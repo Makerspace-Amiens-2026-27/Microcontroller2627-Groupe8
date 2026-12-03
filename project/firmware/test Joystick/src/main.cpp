@@ -35,3 +35,4 @@ float normalizeJoystick(int raw, int center) {
     int range = (offset > 0) ? (4095 - center) : center;
     return constrain((float)offset / range, -1.0f, 1.0f);
 }
+//& "$env:USERPROFILE\.platformio\penv\Scripts\platformio.exe" device monitor -b 115200 pour afficher les valeurs du joystick sur le port série
