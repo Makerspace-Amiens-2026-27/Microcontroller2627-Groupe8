@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "makerspace-unilasalle") (type "KiCad") (uri "${KIPRJMOD}/lib/makerspace-library/symbol/makerspace-unilasalle.kicad_sym") (options "") (descr ""))
+	(lib (name "XIAO-ESP32-S3-SMD") (type "KiCad") (uri "${KIPRJMOD}/lib/makerspace-library/symbol/XIAO-ESP32-S3-SMD.kicad_sym") (options "") (descr ""))
+	(lib (name "Joystick") (type "KiCad") (uri "${KIPRJMOD}/lib/makerspace-library/symbol/Joystick.kicad_sym") (options "") (descr ""))
+)

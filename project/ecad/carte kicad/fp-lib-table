@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "makerspace") (type "KiCad") (uri "${KIPRJMOD}/lib/makerspace-library/footprint") (options "") (descr ""))
+	(lib (name "Seeed Studio XIAO Series Library") (type "KiCad") (uri "${KIPRJMOD}/lib/Seeed Studio XIAO Series Library") (options "") (descr ""))
+	(lib (name "SparkFun-KiCad-Libraries-main") (type "KiCad") (uri "${KIPRJMOD}/lib/SparkFun-KiCad-Libraries-main") (options "") (descr ""))
+)
