@@ -3295,7 +3295,7 @@
 			(uuid "db51acba-e12e-4467-9b05-196b6fa83a85")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#PWR01")
 					(unit 1)
@@ -3398,7 +3398,7 @@
 			(uuid "c64eb71b-1c82-4102-8792-8ff5ae9c1552")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "SW3")
 					(unit 1)
@@ -3477,7 +3477,7 @@
 			(uuid "78245362-704c-48d6-8531-eec809e7d7ba")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#FLG02")
 					(unit 1)
@@ -3554,7 +3554,7 @@
 			(uuid "0f315274-c269-4e44-bc04-da0775da19e3")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#PWR03")
 					(unit 1)
@@ -3632,7 +3632,7 @@
 			(uuid "654fbe0e-e3db-4c63-9731-d73b32f08189")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#PWR011")
 					(unit 1)
@@ -3712,7 +3712,7 @@
 			(uuid "a314bc9c-97a9-474a-b384-7c316df2980b")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "SW1")
 					(unit 1)
@@ -3790,7 +3790,7 @@
 			(uuid "3d65ee42-6c78-4985-ae6e-5a9182b46ad0")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#PWR02")
 					(unit 1)
@@ -3868,7 +3868,7 @@
 			(uuid "ba0697ef-8435-46d6-83b6-78db461df95f")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#PWR06")
 					(unit 1)
@@ -3950,7 +3950,7 @@
 			(uuid "a02ccac1-ab5d-48e8-933d-d04e7245d048")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "SW2")
 					(unit 1)
@@ -4042,7 +4042,7 @@
 			(uuid "aecd33e5-47cb-41e8-aa3f-a59a68969c41")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "D1")
 					(unit 1)
@@ -4120,7 +4120,7 @@
 			(uuid "ec50fbd2-72d4-474e-8aa5-9d9ec37a18c9")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#PWR04")
 					(unit 1)
@@ -4198,7 +4198,7 @@
 			(uuid "1ad708b1-5552-4614-aa80-fb3dc2243dbc")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#PWR09")
 					(unit 1)
@@ -4280,7 +4280,7 @@
 			(uuid "d7bbcfe3-5130-4401-91f9-de2595b0861a")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "C1")
 					(unit 1)
@@ -4359,7 +4359,7 @@
 			(uuid "9b560f70-2f84-456c-bf07-6245e4c879ae")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#FLG01")
 					(unit 1)
@@ -4437,7 +4437,7 @@
 			(uuid "560df199-1975-4424-870b-83593a17e055")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#PWR012")
 					(unit 1)
@@ -4555,7 +4555,7 @@
 			(uuid "63269a0c-d19c-454c-be05-61e1a48e0c05")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "J2")
 					(unit 1)
@@ -4637,7 +4637,7 @@
 			(uuid "a1f72a3a-c465-4425-9435-c5adaa791798")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "R1")
 					(unit 1)
@@ -4677,9 +4677,8 @@
 				)
 			)
 		)
-		(property "Footprint" "xiao:xiao-esp32-s3-dip"
+		(property "Footprint" "Seeed Studio XIAO Series Library:XIAO-ESP32-S3-DIP"
 			(at 72.898 84.582 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4786,7 +4785,7 @@
 			(uuid "3ee12250-e00a-4f1c-8625-f54ce2047fd4")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "U1")
 					(unit 1)
@@ -4864,7 +4863,7 @@
 			(uuid "fdc31d36-87a5-4ade-a495-2de700b65af0")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#PWR05")
 					(unit 1)
@@ -4944,7 +4943,7 @@
 			(uuid "87ac2bfd-fa9d-4d54-b8e7-4989a7366c5c")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "R2")
 					(unit 1)
@@ -5022,7 +5021,7 @@
 			(uuid "d5129c65-c916-4099-87a7-4fe314d7f60c")
 		)
 		(instances
-			(project "carte kicad"
+			(project "carte kicad avec schema"
 				(path "/60953b75-1078-4f73-99bf-649c607dbff3"
 					(reference "#PWR07")
 					(unit 1)
